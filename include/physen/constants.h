@@ -37,4 +37,8 @@ extern const double elgf;
 extern const double prmm;
 extern const double nemm;
 
+// Aerodynamics
+
+extern const double eagr;
+
 #endif
