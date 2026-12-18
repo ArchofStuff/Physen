@@ -1,7 +1,7 @@
 // Mechanics
 
 #include <cmath>
-#include "constants.h"
+#include "src/constants.h"
 
 double velocity(double ds, double dt) {
     if (dt == 0) {
