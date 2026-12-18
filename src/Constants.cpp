@@ -36,3 +36,7 @@ const double numa = 5.050783746e-27; // Nuclear Magneton (J/T)
 const double elgf = -2.00231930436; // Electron g-factor (Dimensionless)
 const double prmm = 1.410608e-26; // Proton Magnetic Moment (J/T)
 const double nemm = -9.6623651e-27; // Neutron Magnetic Moment (J/t)
+
+// Aerodynamics
+
+const double eagr = 9.80665; // Earth's Gravity (m/s^2)
