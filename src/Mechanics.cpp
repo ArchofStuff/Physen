@@ -2,7 +2,7 @@
 
 #include <cmath>
 #include <stdexcept>
-#include "src/constants.h"
+#include "include/physen/constants.h"
 
 double velocity(double ds, double dt) {
     if (dt == 0) {
