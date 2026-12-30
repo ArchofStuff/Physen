@@ -6,8 +6,8 @@ const double elementarycharge = 1.602176634e-19; // Elementary Charge (C)
 const double boltzmannconstant = 1.380649e-23; // Boltzmann Constant (J/K)
 const double avogadroconstant = 6.02214076e23; // Avogadro Constant (mol^-1)
 const double finestructureconstant = 7.2973525643e-3; // Fine-structure Constant (Dimensionless)
-const double vacuum permeability = 1.25663706127e-6; // Vacuum Permeability (F/M)
-const double vacuum permitivitty = 8.8541878188e-12; // Vacuum Permitvitty (H/M)
+const double vacuumpermeability = 1.25663706127e-6; // Vacuum Permeability (F/M)
+const double vacuumpermitivitty = 8.8541878188e-12; // Vacuum Permitvitty (H/M)
 // YOU WILL NOT BELIEVE THE NUMBER OF TIMES I MIXED UP PERMEABILITY AND PERMITIVITY.
 const double impendancefreespace = 376.730313; // Impedance of Free Space (Omega) Note: Yay! No scientific notation on this one!
 const double rydbergconstant = 1.0973731568e7; // Rydberg Constant (m^-1)
