@@ -11,6 +11,6 @@ double frequency(double time);
 double impulse(double net_force, double time);
 double work(double F, double ds, double theta);
 double kinetic_energy(double mass, double velocity);
-double efficiency(double workoutput, double energyinput)
+double efficiency(double workoutput, double energyinput);
 
 #endif
