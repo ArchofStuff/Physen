@@ -15,3 +15,5 @@ extern const double rydbergconstant = 1.0973731568e7; // Rydberg Constant (m^-1)
 extern const double stefanboltzmannconstant = 5.670374419e-8; // Stefan-Boltzmann Constant (W/(m^2 * K^4))
 extern const double wiendisplacementconstant = 2.897771955e-3; // Wien Displacement Constant (m*K)
 extern const double gasconstant = 8.314462618; // Gas Constant (J/(mol * K))
+extern const double PI = 3.14159265358979; // Pie!
+extern const double E = 2.718281828459045; // Eulers Number!
