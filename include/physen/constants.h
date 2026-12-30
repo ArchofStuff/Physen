@@ -3,42 +3,42 @@
 
 // Fundamental Constants
 
-extern const double sol;
-extern const double grco;
-extern const double plco;
-extern const double repc;
-extern const double elch;
-extern const double boco;
-extern const double avco;
-extern const double fsco;
-extern const double vpe;
-extern const double vpi;
-extern const double imfs;
-extern const double ryco;
-extern const double sbco;
-extern const double widc;
-extern const double gaco;
+extern const double speedoflight;
+extern const double gravityconstant;
+extern const double planckconstant;
+extern const double redplanckconstant;
+extern const double elementarycharge;
+extern const double boltzmannconstant;
+extern const double avogadroconstant;
+extern const double finestructureconstant;
+extern const double vacuumpermeability;
+extern const double vacuumpermitivity;
+extern const double impendancefreespace;
+extern const double rydbergconstant;
+extern const double stefboltzmanconstant;
+extern const double wiendisplacementconstant;
+extern const double gasconstant;
 
 // Particle Physics Constants
 
-extern const double elma;
-extern const double prma;
-extern const double nema;
-extern const double muma;
-extern const double tama;
-extern const double ecmr;
-extern const double cler;
-extern const double bora;
-extern const double cwle;
-extern const double rcwl;
-extern const double boma;
-extern const double numa;
-extern const double elgf;
-extern const double prmm;
-extern const double nemm;
+extern const double electronmass;
+extern const double protonmass;
+extern const double neutronmass;
+extern const double muonmass;
+extern const double taumass;
+extern const double electroncmratio;
+extern const double classelectronradius;
+extern const double bohrradius;
+extern const double compwavelengthelectron;
+extern const double redcompwavelength;
+extern const double bohrmagneton;
+extern const double nuclearmagneton;
+extern const double electrongfactor;
+extern const double protonmagneticmoment;
+extern const double neutronmagneticmoment;
 
 // Aerodynamics
 
-extern const double eagr;
+extern const double earthgravity;
 
 #endif
