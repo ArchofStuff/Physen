@@ -43,3 +43,26 @@ double frequency(double time) {
     
     return 1 / time;
 }
+
+double impulse(double net_force, double time) {
+    return net_force * time;
+}
+
+double work(double F, double ds, double theta) {
+    return F * ds * std::cos(theta);
+}
+
+double kinetic_energy(double mass, double velocity) {
+    return (mass * (velocity * velocity)) / 2;
+}
+
+double efficiency(double workoutput, double energyinput) {
+
+    // workoutput and energyinput are measured via joules
+    
+    if (energyinput == 0) {
+        throw std::runtime_error("Cannot divide by zero!");
+    }
+
+    return workoutput/energyinput;
+}
