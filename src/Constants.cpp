@@ -1,24 +1,5 @@
 // Universal Constants!!!
 
-// Fundamental Constants
-
-const double speedoflight = 2.99792458e8; // Speed of Light (m/s)
-const double gravityconstant = 6.67430e-11; // Gravitational Constant (m^3 / (kg * s^2))
-const double planckconstant = 6.62607015e-34; // Planck Constant (J*s)
-const double redplanckconstant = 1.054571817e-34; // Reduced Planck Constant (J*s)
-const double elementarycharge = 1.602176634e-19; // Elementary Charge (C)
-const double boltzmannconstant = 1.380649e-23; // Boltzmann Constant (J/K)
-const double avogadroconstant = 6.02214076e23; // Avogadro Constant (mol^-1)
-const double finestructureconstant = 7.2973525643e-3; // Fine-structure Constant (Dimensionless)
-const double vacuum permeability = 1.25663706127e-6; // Vacuum Permeability (F/M)
-const double vacuum permitivitty = 8.8541878188e-12; // Vacuum Permitvitty (H/M)
-// YOU WILL NOT BELIEVE THE NUMBER OF TIMES I MIXED UP PERMEABILITY AND PERMITIVITY.
-const double impendancefreespace = 376.730313; // Impedance of Free Space (Omega) Note: Yay! No scientific notation on this one!
-const double rydbergconstant = 1.0973731568e7; // Rydberg Constant (m^-1)
-const double stefboltzmanconstant = 5.670374419e-8; // Stefan-Boltzmann Constant (W/(m^2 * K^4))
-const double wiendisplacementconstant = 2.87771955e-3; // Wien Displacement Constant (m*K)
-const double gasconstant = 8.314462618; // Gas Constant (J/(mol * K))
-
 // Particle Physics Constants
 
 const double electronmass = 9.109383714e-31; // Electron Mass (kg)
