@@ -6,7 +6,7 @@
 
 double velocity(double ds, double dt) {
     if (dt == 0) {
-        hrow std::runtime_error("Cannot divide by zero!");
+        throw std::runtime_error("Cannot divide by zero!");
     }
 
     return ds / dt;
@@ -14,7 +14,7 @@ double velocity(double ds, double dt) {
 
 double acceleration(double dv, double dt) {
     if (dt == 0) {
-        hrow std::runtime_error("Cannot divide by zero!");
+        throw std::runtime_error("Cannot divide by zero!");
     }
 
     return dv / dt;
@@ -38,7 +38,7 @@ double torque(double r, double F, double theta) {
 
 double frequency(double time) {
     if (time == 0) {
-        hrow std::runtime_error("Cannot divide by zero!");
+        throw std::runtime_error("Cannot divide by zero!");
     }
     
     return 1 / time;
