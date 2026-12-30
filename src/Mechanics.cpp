@@ -33,6 +33,7 @@ double momentum(double mass, double velocity) {
 }
 
 double torque(double r, double F, double theta) {
+    // Radians
     return r * F * std::sin(theta);
 }
 
@@ -49,6 +50,7 @@ double impulse(double net_force, double time) {
 }
 
 double work(double F, double ds, double theta) {
+    // Radians
     return F * ds * std::cos(theta);
 }
 
