@@ -1,5 +1,5 @@
-#ifndef CALCULATIONS_H
-#define CALCULATIONS_H
+#ifndef Mechanics
+#define Mechanics
 
 double velocity(double ds, double dt);
 double acceleration(double dv, double dt);
