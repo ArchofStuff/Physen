@@ -99,7 +99,7 @@ double averagenetforce(double dp, double dt) {
     if (dt == 0) {
         throw std::runtime_error("Cannot divide by zero!");
     }
-    return dp / dt
+    return dp / dt;
 }
 
 double angularvelocity(double dtheta, double dt) {
