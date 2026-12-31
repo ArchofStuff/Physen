@@ -4,6 +4,10 @@ A huge library for Physics. Including constants, equations, functions, et cetera
 
 ## How to set up Physen
 
+>[!IMPORTANT]
+>You need to have the CMake and Clang++ external programs installed.
+>The terminal instructions work both in zsh and bash.
+
 ### Step 1a. Clone the repository
 
 ```bash
