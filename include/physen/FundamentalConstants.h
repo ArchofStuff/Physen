@@ -18,5 +18,7 @@ extern const double rydbergconstant;
 extern const double stefboltzmanconstant;
 extern const double wiendisplacementconstant;
 extern const double gasconstant;
+extern const double pi;
+extern const double e;
 
 #endif
