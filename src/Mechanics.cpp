@@ -304,6 +304,9 @@ double kinematicviscosity(double dynamicviscosity, double fluiddensity) {
     if (fluiddensity <= 0) {
         throw std::runtime_error("Fluid density must be greater than zero!");
     }
+    if (dynamicviscosity < 0) {
+        throw std::runtime_error("Dynamic viscosity cannot be negative!");
+    }
 
     return dynamicviscosity / fluiddensity;
 }
