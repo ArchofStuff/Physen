@@ -1,9 +1,12 @@
 # Physen
 A huge library for Physics. Including constants, equations, functions, et cetera!
 
-# How to set up Physen
+## How to set up Physen
 
-[!IMPORTANT]
-Make sure you have git installed!
+> [!IMPORTANT]
+> The following commands are for the Bash command line, not zsh; if you use zsh, you are on your own.
 
-1. Use: "git clone https://github.com/ArchofStuff/Physen.git" in the bash terminal to
+Step 1a. Use: "git clone https://github.com/ArchofStuff/Physen.git" in the bash terminal to clone this repository.
+Step 1b. Click the green code button, and click "Download ZIP"
+
+Step 2. Navigate to the repo
