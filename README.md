@@ -6,7 +6,8 @@ A huge library for Physics. Including constants, equations, functions, et cetera
 > [!IMPORTANT]
 > The following commands are for the Bash command line, not zsh; if you use zsh, you are on your own.
 
-Step 1a. Use: ```bash
+Step 1a. Use: 
+```bash
 git clone https://github.com/ArchofStuff/Physen.git
 ```
 
