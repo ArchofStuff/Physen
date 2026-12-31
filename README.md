@@ -20,4 +20,26 @@ Step 2. Navigate to the repo:
 cd Physen
 ```
 
-Step 3. 
+Step 3. Compile the library.
+```bash
+clang++ -dynamiclib -fPIC \
+    src/FundamentalConstants.cpp \
+    src/AerodynamicConstants.cpp \
+    src/ParticlePhysicsConstants.cpp \
+    src/Mechanics.cpp \
+    -Iinclude \
+    -o libphysen.dylib
+  ```
+  The expected output should be:
+  ```bash
+  libphysen.dylib
+  ```
+
+  Step 4. Compiling a project with the library: assume we are using "MyPhysicsProject" and that they are siblings with Physen.
+  *EXAMPLE*
+  ```bash
+  clang++ main.cpp \
+    -I../Physen/include \
+    ../Physen/libphysen.dylib \
+    -o MyPhysicsProject
+  ```
