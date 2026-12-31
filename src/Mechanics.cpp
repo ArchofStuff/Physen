@@ -93,7 +93,7 @@ double gravitationalforce(double massone, double masstwo, double distance) {
 }
 
 double gpe(double mass, double vertical_height) {
-    return mass * earthgravity * vertical_heihgt;
+    return mass * earthgravity * vertical_height;
 }
 
 double averagenetforce(double dp, double dt) {
