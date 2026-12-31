@@ -91,3 +91,36 @@ double centripetalforce(double mass, double tangential_velocity, double curvatur
 double gravitationalforce(double massone, double masstwo, double distance) {
     return gravityconstant * (massone * masstwo / distance * distance);
 }
+
+double gpe(double mass, double vertical_height) {
+    return mass * earthgravity * vertical_heihgt;
+}
+
+double averagenetforce(double dp, double dt) {
+    if (dt == 0) {
+        std::runtime_error("Cannot divide by zero!");
+    }
+    return dp / dt
+}
+
+double angularvelocity(double dtheta, double dt) {
+    if (dt == 0) {
+        std::runtime_error("Cannot divide by zero!");
+    }
+    return dtheta / dt;
+}
+
+double angularacceleration(double domega, double dt) {
+    if (dt == 0) {
+        std::runtime_error("Cannot divide by zero!");
+    }
+    return domega / dt;
+}
+
+double nettorque(double momentofinertia, double angularacceleration) {
+    return momentofinertia * angularacceleration;
+}
+
+double angularmomentum(double angularvelocity, double momentofinertia) {
+    return angularvelocity * momentofinertia
+}
