@@ -37,6 +37,9 @@ double weight(double mass) {
 }
 
 double momentum(double mass, double velocity) {
+    if (mass < 0) {
+        throw std::runtime_error("Mass cannot be less than 0!");
+    }
     return mass * velocity;
 }
 
@@ -63,12 +66,16 @@ double work(double F, double ds, double theta) {
 }
 
 double kinetic_energy(double mass, double velocity) {
+    if (mass < 0) {
+        throw std::runtime_error("Mass cannot be less than 0!");
+    }
     return (mass * (velocity * velocity)) / 2;
 }
 
 double efficiency(double workoutput, double energyinput) {
 
     // workoutput and energyinput are measured in joules
+    // It outputs decmials, not percantages.
     
     if (energyinput == 0) {
         throw std::runtime_error("Cannot divide by zero!");
@@ -93,15 +100,23 @@ double forcemagnitude(double springconstant, double displacement) {
 }
 
 double centripetalforce(double mass, double tangential_velocity, double curvature_radius) {
+    if (mass < 0) {
+        throw std::runtime_error("Mass cannot be less than 0!");
+    }
+    
     if (curvature_radius == 0) {
-        throw std::runtime_error("Curvature radius cannot be 0!")
+        throw std::runtime_error("Curvature radius cannot be 0!");
     }
     return (mass * (tangential_velocity * tangential_velocity)) / curvature_radius;
 }
 
 double gravitationalforce(double massone, double masstwo, double distance) {
+    if (massone < 0 || masstwo < 0) {
+        throw std::runtime_error("Masses cannot be less than 0!");
+    }
+    
     if (distance == 0) {
-        throw std::runtime_error("Distance cannot be 0!")
+        throw std::runtime_error("Distance cannot be 0!");
     }
     return gravityconstant * (massone * masstwo / (distance * distance));
 }
@@ -169,6 +184,10 @@ double centripetalacceleration(double velocity, double radius) {
 }
 
 double workenergy(double mass, double initialvelocity, double finalvelocity) {
+    if (mass < 0) {
+        throw std::runtime_error("Mass cannot be less than 0!");
+    }
+    
     if (mass < 0) {
         throw std::runtime_error("Mass cannot be negative!");
     }
