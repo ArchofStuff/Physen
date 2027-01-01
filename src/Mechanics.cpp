@@ -23,10 +23,16 @@ double acceleration(double dv, double dt) {
 }
 
 double force(double mass, double acceleration) {
-  return mass * acceleration;
+    if (mass < 0) {
+        throw std::runtime_error("Mass cannot be less than 0!");
+    }
+    return mass * acceleration;
 }
 
 double weight(double mass) {
+    if (mass < 0) {
+        throw std::runtime_error("Mass cannot be less than 0!");
+    }
     return mass * earthgravity;
 }
 
@@ -72,6 +78,9 @@ double efficiency(double workoutput, double energyinput) {
 }
 
 double kineticfriction(double frictioncoefficient, double normalforce) {
+    if (frictioncoefficient < 0 || normalforce < 0) {
+        throw std::runtime_error("Friction coefficient and normal force cannot be negative!");
+    }
     return frictioncoefficient * normalforce;
 }
 
@@ -84,10 +93,16 @@ double forcemagnitude(double springconstant, double displacement) {
 }
 
 double centripetalforce(double mass, double tangential_velocity, double curvature_radius) {
+    if (curvature_radius == 0) {
+        throw std::runtime_error("Curvature radius cannot be 0!")
+    }
     return (mass * (tangential_velocity * tangential_velocity)) / curvature_radius;
 }
 
 double gravitationalforce(double massone, double masstwo, double distance) {
+    if (distance == 0) {
+        throw std::runtime_error("Distance cannot be 0!")
+    }
     return gravityconstant * (massone * masstwo / (distance * distance));
 }
 
@@ -137,7 +152,7 @@ double motiondisplacement(double initialvelocity, double acceleration, double ti
     return (initialvelocity * time) + (0.5 * acceleration * time * time);
 }
 
-double staticfriction(double frictioncoefficient, double normalforce) {
+double maximumstaticfriction(double frictioncoefficient, double normalforce) {
     if (frictioncoefficient < 0 || normalforce < 0) {
         throw std::runtime_error("Friction coefficient and normal force cannot be negative!");
     }
@@ -176,6 +191,7 @@ double powerfromforce(double force, double velocity, double theta) {
 }
 
 double momentofinertia(const std::vector<double>& masses, const std::vector<double>& radii) {
+    // Point masses at specified radii
 
     if (masses.size() != radii.size()) {
         throw std::runtime_error("Mass and radius vectors must have matching sizes!");
@@ -195,10 +211,12 @@ double momentofinertia(const std::vector<double>& masses, const std::vector<doub
 }
 
 double rotationalwork(double torque, double angulardisplacement) {
+    // Constant torque
     return torque * angulardisplacement;
 }
 
 double rotationalpower(double torque, double angularvelocity) {
+    // Torque and angular velocity aligned
     return torque * angularvelocity;
 }
 
@@ -211,6 +229,7 @@ double rotationalkineticenergy(double momentofinertia, double angularvelocity) {
 }
 
 double angularimpulse(double torque, double time) {
+    // Constant torque
     return torque * time;
 }
 
@@ -223,6 +242,7 @@ double springpotentialenergy(double springconstant, double displacement) {
 }
 
 double simpleharmonicperiod(double mass, double springconstant) {
+    // Ideal mass-spring oscillator
     if (mass <= 0 || springconstant <= 0) {
         throw std::runtime_error("Mass and spring constant must be greater than zero!");
     }
@@ -231,6 +251,7 @@ double simpleharmonicperiod(double mass, double springconstant) {
 }
 
 double pendulumperiod(double length, double gravity) {
+    // Small-angle approximation
     if (length <= 0 || gravity <= 0) {
         throw std::runtime_error("Length and gravity must be greater than zero!");
     }
@@ -273,6 +294,10 @@ double fluidpressure(double surfacepressure, double fluiddensity,
         throw std::runtime_error("Fluid density and gravity cannot be negative!");
     }
 
+    if (depth < 0) {
+        throw std::runtime_error("Depth cannot be negative!");
+    }
+    
     return surfacepressure + fluiddensity * gravity * depth;
 }
 
@@ -312,6 +337,7 @@ double kinematicviscosity(double dynamicviscosity, double fluiddensity) {
 }
 
 double dragforce(double fluiddensity, double dragcoefficient, double area, double velocity) {
+    // Drag magnitude, not direction
 
     if (fluiddensity < 0 || dragcoefficient < 0 || area < 0) {
         throw std::runtime_error("Drag inputs cannot be negative!");
@@ -373,7 +399,7 @@ double bulkmodulus(double pressurechange, double volumetricstrain) {
         throw std::runtime_error("Volumetric strain cannot be zero!");
     }
 
-    return pressurechange / volumetricstrain;
+    return -pressurechange / volumetricstrain;
 }
 
 double surfacetension(double force, double length) {
